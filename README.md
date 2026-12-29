@@ -113,3 +113,9 @@ Sugerir pregunta o reto utiliza un catálogo de 40 consignas de fiesta para adul
 La configuración usa tarjetas de modalidad y un selector de 2 a 100 jugadores con botones de menos y más. El lobby presencial muestra a los participantes conectados, su avatar, el código y el QR. La pantalla principal coloca avatares y cantidades alrededor de una mesa con mazo, descarte, color, turno, contador y reacciones. Las salas con más de diez participantes permiten recorrer los asientos con Ver más jugadores.
 
 El celular mantiene una mano privada en horizontal, con ingreso y selección de avatar, espera con participantes conectados, color activo, reacciones y las acciones del turno. Se conservan los permisos de evaluación de preguntas y retos, las sugerencias, las acumulaciones y el dado físico.
+
+## Mi rol y decisiones técnicas
+
+- **Mi rol:** diseñé la estructura del proyecto y elegí las tecnologías y la arquitectura. Dirigí el desarrollo y revisé cada implementación; la codificación se hizo con apoyo de IA.
+- **Decisiones clave:** servidor sin dependencias externas (`node server.js`), validación de jugadas y robos en el servidor, y dos modos de juego (presencial y virtual).
+- **Pruebas:** el repositorio incluye pruebas automatizadas, pero el juego no se ha probado con usuarios reales.
