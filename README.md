@@ -117,5 +117,5 @@ El celular mantiene una mano privada en horizontal, con ingreso y selección de 
 ## Mi rol y decisiones técnicas
 
 - **Mi rol:** diseñé la estructura del proyecto y elegí las tecnologías y la arquitectura. Dirigí el desarrollo y revisé cada implementación; la codificación se hizo con apoyo de IA.
-- **Decisiones clave:** servidor sin dependencias externas (`node server.js`), validación de jugadas y robos en el servidor, y dos modos de juego (presencial y virtual).
+- **Decisiones clave:** servidor sin dependencias externas, que se ejecuta localmente con un solo comando, validación de jugadas y robos en el servidor, y dos modos de juego (presencial y virtual).
 - **Pruebas:** el repositorio incluye pruebas automatizadas, pero el juego no se ha probado con usuarios reales.
